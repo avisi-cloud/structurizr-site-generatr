@@ -1,5 +1,6 @@
 package nl.avisi.structurizr.site.generatr
 
+import com.structurizr.dsl.Features
 import com.structurizr.dsl.StructurizrDslParser
 import com.structurizr.model.Element
 import com.structurizr.view.ThemeUtils
@@ -14,7 +15,10 @@ const val ORIGINAL_URL_PROPERTY = "Url"
 
 fun createStructurizrWorkspace(workspaceFile: File) =
     StructurizrDslParser()
-        .apply { parse(workspaceFile) }
+        .apply {
+            features.disable(Features.SCRIPTS)
+            parse(workspaceFile)
+        }
         .workspace
         .apply {
             ThemeUtils.loadThemes(this)

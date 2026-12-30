@@ -42,11 +42,6 @@ dependencies {
 
     runtimeOnly("org.slf4j:slf4j-simple:2.0.20")
 
-    // Support for Structurizr scripting languages
-    runtimeOnly("org.jetbrains.kotlin:kotlin-scripting-jsr223:2.4.21")
-    runtimeOnly("org.codehaus.groovy:groovy-jsr223:3.0.25")
-    runtimeOnly("org.jruby:jruby-core:9.4.15.0")
-
     testImplementation(kotlin("test"))
     testImplementation("org.junit.jupiter:junit-jupiter-params")
     testImplementation("com.willowtreeapps.assertk:assertk-jvm:0.28.1")
