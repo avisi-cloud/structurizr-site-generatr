@@ -186,6 +186,10 @@ using the `--help` operator.
 
 By default, the generated website will be placed in `./build`, which is overwritten if it already exisits.
 
+Note that usage of Structurizr DSL [scripts](https://docs.structurizr.com/dsl/scripts) and
+[plugins](https://docs.structurizr.com/dsl/plugins) is not allowed, parsing a workspace
+with those features present will fail.
+
 #### For those taking the Docker approach
 
 When using the Docker approach, the local file system must be made available to the temporary Structurizr Site
