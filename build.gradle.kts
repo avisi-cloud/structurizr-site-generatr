@@ -31,7 +31,7 @@ dependencies {
     implementation("net.sourceforge.plantuml:plantuml:1.2026.10")
 
     implementation("com.vladsch.flexmark:flexmark-all:0.64.8")
-    implementation("org.asciidoctor:asciidoctorj:3.0.1")
+    implementation("org.asciidoctor:asciidoctorj:3.1.0")
     implementation("org.jsoup:jsoup:1.24.1")
 
     implementation("org.jetbrains.kotlinx:kotlinx-html-jvm:0.12.0")
