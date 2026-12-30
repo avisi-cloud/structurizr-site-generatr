@@ -5,6 +5,7 @@
  * - "Big Bank plc - Internet Banking System" (https://structurizr.com/share/36141/)
 */
 workspace "Big Bank plc" "This is an example workspace to illustrate the key features of Structurizr, via the DSL, based around a fictional online banking system." {
+    !impliedRelationships com.structurizr.model.CreateImpliedRelationshipsUnlessSameRelationshipExistsStrategy
     !docs workspace-docs
     !adrs workspace-adrs
 
