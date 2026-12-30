@@ -17,6 +17,7 @@ fun createStructurizrWorkspace(workspaceFile: File) =
     StructurizrDslParser()
         .apply {
             features.disable(Features.SCRIPTS)
+            features.disable(Features.PLUGINS)
             parse(workspaceFile)
         }
         .workspace
